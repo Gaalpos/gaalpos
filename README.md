@@ -12,4 +12,3 @@ Young software developer. I like building useful software that is nice to look a
 | **[Journal](https://github.com/Gaalpos/Journal)**<br>Private journal, fork of [June](https://github.com/DenserMeerkat/June) | <img src="https://skillicons.dev/icons?i=kotlin,sqlite" height="32" alt="Kotlin, SQLite"> |
 | **[Eclipse Timer](https://github.com/Gaalpos/eclipse-timer)**<br>Countdown with spoken steps | <img src="https://skillicons.dev/icons?i=html,css,js" height="32" alt="HTML, CSS, JavaScript"> |
 
-Made with [Claude Code](https://claude.com/claude-code).
